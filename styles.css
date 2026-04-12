@@ -149,6 +149,13 @@ a {
   align-items: center;
 }
 
+.events-cards-grid {
+  width: 100%;
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 16px;
+}
+
 .section-head {
   margin-bottom: 18px;
   text-align: center;
@@ -220,7 +227,7 @@ a {
 
 .event-box,
 .event-details-card {
-  width: min(100%, 900px);
+  width: 100%;
   padding: 30px 26px;
   border-radius: 14px;
   border: 1px solid var(--border);
@@ -234,6 +241,24 @@ a {
   align-items: center;
   gap: 8px;
   text-align: center;
+  min-height: 420px;
+}
+
+.event-box-logo {
+  width: 142px;
+  height: 142px;
+  display: grid;
+  place-items: center;
+  border-radius: 16px;
+  border: 1px solid rgba(255, 255, 255, 0.16);
+  background: rgba(255, 255, 255, 0.03);
+  margin-bottom: 8px;
+}
+
+.event-box-logo img {
+  width: 98px;
+  height: 98px;
+  object-fit: contain;
 }
 
 .event-box h3,
@@ -274,6 +299,12 @@ a {
 
 .event-details-card-wrap {
   margin-top: 72px;
+  display: flex;
+  justify-content: center;
+}
+
+.event-details-card {
+  width: min(100%, 900px);
 }
 
 .committees-intro {
@@ -559,6 +590,10 @@ a {
     height: 62px;
   }
 
+  .events-cards-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
   .branch-card {
     width: min(100%, 760px);
     min-height: 200px;
@@ -621,6 +656,25 @@ a {
   .event-box,
   .event-details-card {
     padding: 24px 18px;
+  }
+
+  .events-cards-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .event-box {
+    min-height: 0;
+  }
+
+  .event-box-logo {
+    width: 112px;
+    height: 112px;
+    border-radius: 14px;
+  }
+
+  .event-box-logo img {
+    width: 76px;
+    height: 76px;
   }
 
   .team-page {
